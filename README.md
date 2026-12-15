@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!NOTE][!IIMPORTANT]
 > This repo has been replaced with hymission in my config. Archiving this forever!
 
 # hycov (Maintained Fork)
