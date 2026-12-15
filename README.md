@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repo has been replaced with hymission in my config. Archiving this forever!
+
 # hycov (Maintained Fork)
 
 A Hyprland overview mode plugin, a new tiling WM workflow.  
